@@ -10,5 +10,7 @@ I currently work at **Circles**, building backend services with **Java/Spring Bo
 Previously, I worked at **CodeGen International** as a Trainee Software Engineer, building backend features and integrations with **Java, Python, and MySQL**.
 
 My repositories: [github.com/afsalahamed07](https://github.com/afsalahamed07?tab=repositories)
+
 LinkedIn: [linkedin.com/in/afsal-rasheed](https://linkedin.com/in/afsal-rasheed)
+
 Email: afsalahamed07@gmail.com
