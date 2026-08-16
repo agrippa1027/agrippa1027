@@ -72,7 +72,7 @@ I’m interested in system design, clean architecture, distributed systems, and 
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-afsalahamed07-262626?style=for-the-badge&logo=github&logoColor=dadada)](https://github.com/afsalahamed07?tab=repositories)
+[![GitHub](https://img.shields.io/badge/GitHub-afsalahamed07-262626?style=for-the-badge&logo=github&logoColor=dadada)](https://github.com/agrippa1027?tab=repositories)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Afsal%20Rasheed-5f87af?style=for-the-badge&logo=linkedin&logoColor=dadada&labelColor=1c1c1c)](https://linkedin.com/in/afsal-rasheed)
 [![Email](https://img.shields.io/badge/Email-afsalahamed07%40gmail.com-af5f5f?style=for-the-badge&logo=gmail&logoColor=dadada&labelColor=1c1c1c)](mailto:afsalahamed07@gmail.com)
 
