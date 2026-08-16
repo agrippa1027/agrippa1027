@@ -27,7 +27,7 @@ I’m interested in system design, clean architecture, distributed systems, and 
 
 <div align="center">
 
-[![Good Stuffs](https://img.shields.io/badge/Good%20Stuffs-87afaf?style=flat-square&logo=github&logoColor=dadada&labelColor=1c1c1c)](https://github.com/afsalahamed07?tab=repositories)
+[![Good Stuffs](https://img.shields.io/badge/Good%20Stuffs-87afaf?style=flat-square&logo=github&logoColor=dadada&labelColor=1c1c1c)](https://github.com/agrippa1027?tab=repositories)
 
 </div>
 
