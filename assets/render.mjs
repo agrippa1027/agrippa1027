@@ -96,15 +96,16 @@ function header() {
   save('name', right + 4, 67, marker(0, 6, firstEnd + 10, 58))
 }
 
-// Keep this line at body size even when GitHub scales down the name on mobile.
-function locationLine() {
+// Keep the site and location at the same size, independent of the name on mobile.
+function subheading() {
   const { add, save } = lettering()
-  const [site, location] = labels.get('location').split(' · ')
-  const siteEnd = add(site, 1, 17, bodySize, 'ink')
-  const right = add('· ' + location, siteEnd + 25, 17, bodySize, 'muted')
-  save('location', right + 1, 27, [
-    brush(1, 22, siteEnd - 1),
-    `<path d="M${siteEnd + 6} 16l8-8m-7.5 0h7.5v7.5" stroke-width="1.4" class="arrow"/>`,
+  const [site, location] = labels.get('subheading').split(' · ')
+  const size = 20
+  const siteEnd = add(site, 1, size, size, 'ink')
+  const right = add('· ' + location, siteEnd + 28, size, size, 'muted')
+  save('subheading', right + 1, size + 10, [
+    brush(1, size + 5, siteEnd - 1),
+    `<path d="M${siteEnd + 7} ${size - 1}l9-9m-8.5 0h8.5v8.5" stroke-width="1.5" class="arrow"/>`,
   ].join('\n  '))
 }
 
@@ -125,7 +126,7 @@ function render(name, { prefixWords = 0, employer = false, nav = false, gap = 0 
 }
 
 header()
-locationLine()
+subheading()
 render('telecom', { prefixWords: Infinity, gap: 4.5 })
 render('circles', { employer: true })
 render('daily-log', { prefixWords: 3, gap: 1 })
