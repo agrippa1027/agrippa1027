@@ -1,4 +1,4 @@
-[![Afsal Rasheed · Colombo, Sri Lanka · afsal.lk](assets/lettering/afsal.svg)](https://afsal.lk)
+[![Afsal Rasheed](assets/lettering/name.svg)<br>![afsal.lk · Colombo, Sri Lanka](assets/lettering/location.svg)](https://afsal.lk)
 
 [![I build telecom APIs](assets/lettering/telecom.svg)![ and AI agents at Circles.](assets/lettering/circles.svg)][work]<br>
 [![I also put a calendar in Neovim](assets/lettering/daily-log.svg)][log]

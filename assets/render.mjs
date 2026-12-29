@@ -12,6 +12,7 @@ const labels = new Map(
     .map(([, text, name]) => [name, text.trim()])
 )
 const round = n => Math.round(n * 100) / 100
+const bodySize = 17
 
 // Keep Digital Delivery's natural spacing and store each outline once per image.
 function lettering() {
@@ -88,17 +89,22 @@ function brush(x, y, width, height = 3.3) {
 
 function header() {
   const { add, save } = lettering()
-  const [name, location, site] = labels.get('afsal').split(' · ')
-  const [first, last] = name.toUpperCase().split(' ')
+  const [first, last] = labels.get('name').toUpperCase().split(' ')
   const firstEnd = add(first, 10, 53, 48, 'marker', -1.5)
   const lastEnd = add(last, firstEnd + 24, 53, 48, 'name', -1.5)
   const right = add('.', lastEnd - 1, 53, 48, 'dot')
-  const siteEnd = add(site, 2, 96, 23, 'ink')
-  const bottom = add('· ' + location, siteEnd + 36, 96, 22, 'muted')
-  save('afsal', Math.max(right, bottom) + 4, 114, [
-    marker(0, 6, firstEnd + 10, 58),
-    brush(2, 103, siteEnd - 2, 4),
-    `<path d="M${siteEnd + 9} 95l11-11m-10 0h10v10" stroke-width="1.7" class="arrow"/>`,
+  save('name', right + 4, 67, marker(0, 6, firstEnd + 10, 58))
+}
+
+// Keep this line at body size even when GitHub scales down the name on mobile.
+function locationLine() {
+  const { add, save } = lettering()
+  const [site, location] = labels.get('location').split(' · ')
+  const siteEnd = add(site, 1, 17, bodySize, 'ink')
+  const right = add('· ' + location, siteEnd + 25, 17, bodySize, 'muted')
+  save('location', right + 1, 27, [
+    brush(1, 22, siteEnd - 1),
+    `<path d="M${siteEnd + 6} 16l8-8m-7.5 0h7.5v7.5" stroke-width="1.4" class="arrow"/>`,
   ].join('\n  '))
 }
 
@@ -109,16 +115,17 @@ function render(name, { prefixWords = 0, employer = false, nav = false, gap = 0 
   const plain = employer ? text.slice(0, text.lastIndexOf(' ') + 1)
     : text.match(/\S+\s*/g).slice(0, prefixWords).join('')
   const accent = text.slice(plain.length)
-  const start = add(plain, 1, 17, 17, 'body')
+  const start = add(plain, 1, 17, bodySize, 'body')
   const end = employer ? add(accent.toUpperCase(), start + 2, 17, 16, 'marker')
-    : add(accent, start, 17, 17, nav ? 'ink' : 'link')
-  const right = add(label.slice(text.length), end + (employer ? 5 : 0), 17, 17, 'body')
+    : add(accent, start, 17, bodySize, nav ? 'ink' : 'link')
+  const right = add(label.slice(text.length), end + (employer ? 5 : 0), 17, bodySize, 'body')
   const paint = employer ? marker(start - 2, 1, round(end - start + 6), 21)
     : accent ? brush(start, 22, round(end - start)) : ''
   save(name, right + gap + 1, employer || !accent ? 22 : 27, paint)
 }
 
 header()
+locationLine()
 render('telecom', { prefixWords: Infinity, gap: 4.5 })
 render('circles', { employer: true })
 render('daily-log', { prefixWords: 3, gap: 1 })
