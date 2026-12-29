@@ -1,12 +1,12 @@
-[![Afsal Rasheed · Colombo, Sri Lanka · afsal.lk](assets/afsal.svg)](https://afsal.lk)
+[![Afsal Rasheed · Colombo, Sri Lanka · afsal.lk](assets/lettering/afsal.svg)](https://afsal.lk)
 
-[![I build telecom APIs](assets/telecom.svg)![ and AI agents at Circles.](assets/circles.svg)][work]<br>
-[![I also put a calendar in Neovim](assets/daily-log.svg)][log]
-[![and a little Neovim in my browser.](assets/fuzzy-tab-search.svg)][tabs]
+[![I build telecom APIs](assets/lettering/telecom.svg)![ and AI agents at Circles.](assets/lettering/circles.svg)][work]<br>
+[![I also put a calendar in Neovim](assets/lettering/daily-log.svg)][log]
+[![and a little Neovim in my browser.](assets/lettering/fuzzy-tab-search.svg)][tabs]
 
-[![Email](assets/email.svg)][email]
-[![LinkedIn](assets/linkedin.svg)][linkedin]
-[![CV](assets/cv.svg)][cv]
+[![Email](assets/lettering/email.svg)][email]
+[![LinkedIn](assets/lettering/linkedin.svg)][linkedin]
+[![CV](assets/lettering/cv.svg)][cv]
 
 [work]: https://afsal.lk/#experience
 [log]: https://github.com/agrippa1027/daily-log.nvim "Daily Log"

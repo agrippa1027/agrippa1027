@@ -8,7 +8,7 @@ const font = process.env.DIGITAL_DELIVERY_FONT ||
   fileURLToPath(new URL('../../page/src/app/_fonts/DigitalDelivery.ttf', import.meta.url))
 const markdown = readFileSync(new URL('../README.md', import.meta.url), 'utf8')
 const labels = new Map(
-  [...markdown.matchAll(/!\[([^\]]+)\]\(assets\/([\w-]+)\.svg\)/g)]
+  [...markdown.matchAll(/!\[([^\]]+)\]\(assets\/lettering\/([\w-]+)\.svg\)/g)]
     .map(([, text, name]) => [name, text.trim()])
 )
 const round = n => Math.round(n * 100) / 100
@@ -73,7 +73,7 @@ ${[...paths].map(([path, id]) => `    <path id="${id}" d="${path}"/>`).join('\n'
   </defs>
 ${paint ? '  ' + paint + '\n' : ''}${lines.join('\n')}
 </svg>\n`
-    writeFileSync(new URL(name + '.svg', import.meta.url), svg)
+    writeFileSync(new URL('lettering/' + name + '.svg', import.meta.url), svg)
   }
   return { add, save }
 }
