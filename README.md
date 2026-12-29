@@ -1,11 +1,4 @@
-<p>
-  <a href="https://afsal.lk">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/afsal-dark.png">
-      <img src="assets/afsal-light.png" width="620" alt="Afsal Rasheed · Colombo, Sri Lanka · afsal.lk">
-    </picture>
-  </a>
-</p>
+[![Afsal Rasheed · Colombo, Sri Lanka · afsal.lk](assets/afsal.svg)](https://afsal.lk)
 
 [![I build telecom APIs](assets/telecom.svg)![ and AI agents at Circles.](assets/circles.svg)][work]<br>
 [![I also put a calendar in Neovim](assets/daily-log.svg)][log]
